@@ -1,0 +1,102 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: #faf9f5;
+    -fx-accent: #712742;
+    -fx-focus-color: #8d3557;
+    -fx-faint-focus-color: transparent;
+}
+.label, .list-cell { -fx-text-fill: #322638; }
+.app-title, .perfume-name {
+    -fx-font-family: Georgia;
+    -fx-font-size: 28px;
+    -fx-text-fill: #422442;
+}
+.section-title { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #52304f; }
+.login-background {
+    -fx-background-color: linear-gradient(from 0% 10% to 100% 90%, #132f43 0%, #1c5654 38%, #422342 75%, #702e50 100%);
+    -fx-padding: 18;
+}
+.login-form {
+    -fx-background-color: #fffaf5;
+    -fx-background-radius: 20;
+    -fx-padding: 32 38;
+    -fx-spacing: 13;
+    -fx-effect: dropshadow(gaussian, rgba(20,10,30,0.3), 32, 0, 0, 10);
+}
+.login-brand, .brand-name {
+    -fx-text-fill: #00665f;
+    -fx-font-weight: bold;
+}
+.login-brand { -fx-padding: 0 0 12 0; -fx-border-color: transparent transparent #d7c5af transparent; }
+.button {
+    -fx-background-color: #782b49; -fx-text-fill: white; -fx-font-weight: bold;
+    -fx-padding: 9 15; -fx-background-radius: 8; -fx-cursor: hand;
+}
+.button:hover { -fx-background-color: #64203d; }
+.button:pressed { -fx-background-color: #48152c; }
+.secondary-button { -fx-background-color: #e7ebdf; -fx-text-fill: #512b50; }
+.secondary-button:hover { -fx-background-color: #d6dfcb; }
+.button:focused { -fx-border-color: #c09342; -fx-border-radius: 8; -fx-border-width: 2; -fx-border-insets: -2; }
+.text-field, .combo-box-base {
+    -fx-background-color: white; -fx-background-radius: 8; -fx-border-radius: 8;
+    -fx-border-color: #b7acbc; -fx-text-fill: #322638;
+}
+.text-field { -fx-padding: 9 12; -fx-prompt-text-fill: #74697b; }
+.text-field:focused, .combo-box-base:focused { -fx-border-color: #812c4d; }
+.tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: #dce4d7; }
+.tab-pane > .tab-header-area { -fx-padding: 8 12 0 12; }
+.tab { -fx-background-color: transparent; -fx-padding: 8 14; }
+.tab .tab-label { -fx-text-fill: #384635; }
+.tab:selected { -fx-background-color: #faf9f5; }
+.tab:selected .tab-label { -fx-text-fill: #48263f; -fx-font-weight: bold; }
+.catalog-header {
+    -fx-background-color: #faf9f5;
+    -fx-background-radius: 14; -fx-padding: 0 0 4 0; -fx-spacing: 8;
+}
+.catalog-header .app-title { -fx-text-fill: #49253b; }
+.catalog-status { -fx-text-fill: #54604e; }
+.filter-panel, .detail-panel, .list-view {
+    -fx-background-color: white; -fx-border-color: #ddd4df;
+    -fx-background-radius: 12; -fx-border-radius: 12;
+}
+.filter-panel, .detail-panel { -fx-padding: 16; }
+.filter-panel .combo-box { -fx-max-width: infinity; }
+.list-view { -fx-padding: 4; }
+.list-cell { -fx-background-color: white; -fx-padding: 8 10; }
+.list-cell:filled:odd { -fx-background-color: #faf7fa; }
+.list-cell:filled:hover { -fx-background-color: #eee4ee; }
+.list-cell:filled:selected { -fx-background-color: #f2e1e5; -fx-text-fill: #542138; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.similar-card { -fx-background-color: #e8f3ef; -fx-background-radius: 7; -fx-padding: 8; -fx-text-fill: #154f49; }
+
+.filter-panel { -fx-background-color: #e6ebdf; -fx-border-color: #d5ddcb; -fx-spacing: 9; }
+#parfumListesi { -fx-background-color: #fffefa; -fx-border-color: #d7ddcf; -fx-background-insets: 0; -fx-padding: 1; }
+#parfumListesi .column-header, #parfumListesi .filler { -fx-background-color: #dce4d6; -fx-size: 36; }
+#parfumListesi .column-header .label { -fx-alignment: center-left; -fx-padding: 0 8; -fx-text-fill: #344132; }
+#parfumListesi .table-row-cell { -fx-background-color: #fffefa; -fx-cell-size: 38; }
+#parfumListesi .table-row-cell:filled:odd { -fx-background-color: #f6f6ef; }
+#parfumListesi .table-row-cell:filled:hover { -fx-background-color: #e7ebdf; }
+#parfumListesi .table-row-cell:filled:selected { -fx-background-color: #f2dfe5; -fx-border-color: transparent transparent transparent #782b49; -fx-border-width: 0 0 0 3; }
+#parfumListesi .table-cell { -fx-alignment: center-left; -fx-padding: 0 8; -fx-border-color: transparent; -fx-text-fill: #302d30; }
+.showcase, .showcase > .viewport, .detail-panel { -fx-background-color: #291e29; -fx-background-radius: 12; }
+.detail-panel { -fx-border-color: #493444; -fx-padding: 15; }
+.detail-panel .label { -fx-text-fill: #f8efe6; }
+.detail-panel .brand-name, .detail-panel .detail-key { -fx-text-fill: #e8c38e; }
+.detail-panel .perfume-name { -fx-font-size: 25px; }
+.detail-panel .detail-heading { -fx-font-family: Georgia; -fx-font-size: 20px; }
+.detail-panel .stock { -fx-text-fill: #d1ead5; }
+.detail-panel .stock-low { -fx-text-fill: #ff6b6b; -fx-font-weight: bold; -fx-font-size: 15px; }
+#parfumListesi .az-stok { -fx-text-fill: #c62828; -fx-font-weight: bold; }
+.detail-panel .button { -fx-background-color: #e4c28e; -fx-text-fill: #392836; }
+.detail-panel .button:hover { -fx-background-color: #f5d9aa; }
+.detail-panel .similar-card { -fx-background-color: #443143; }
+.detail-panel .separator .line { -fx-border-color: #563f50 transparent transparent transparent; }
+.bottle-stage { -fx-min-height: 106; -fx-background-radius: 8; -fx-background-color: radial-gradient(center 37% 28%, radius 85%, #925267, #593044 62%, #392336); }
+.bottle-cap { -fx-min-width: 22; -fx-max-width: 22; -fx-min-height: 12; -fx-background-color: linear-gradient(to right,#af885d,#f1d39c,#ad8658); }
+.bottle-glass { -fx-min-width: 53; -fx-max-width: 53; -fx-min-height: 60; -fx-background-radius: 8 8 6 6; -fx-border-radius: 8 8 6 6; -fx-border-color: #cfae81; -fx-background-color: linear-gradient(to right,#825565,#432436 20%,#392333 72%,#704958); -fx-font-family: Georgia; -fx-font-size: 20px; }
+
+.family-bar > .bar { -fx-background-color: #782b49; -fx-background-insets: 0; -fx-padding: 5; }
+.family-bar > .track { -fx-background-color: #ede5e7; }
+.detail-panel .recommendation { -fx-background-color: #493449; -fx-text-fill: #fff3e2; -fx-font-weight: normal; -fx-alignment: center-left; }
+.detail-panel .recommendation:hover { -fx-background-color: #62435e; }
